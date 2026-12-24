@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi everyone, I'm WilsonVincent537
 
-<!--
-**WilsonVincent537/WilsonVincent537** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer who is into swimming
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a hobbyist developer. Writing software, learning in public. Based in Rabat.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+Python & FastAPI, Rust & WebAssembly, SQL & PostgreSQL, Python & SQL, Rust, R, Python & Django.
+
+**Any fun fact?**
+I have a folder called misc that I never open.
+
+_Thanks for reading — feel free to look around._
